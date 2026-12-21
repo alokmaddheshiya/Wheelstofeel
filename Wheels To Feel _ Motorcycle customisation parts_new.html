@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wheels To Feel | Motorcycle customisation parts</title>
+<meta name="claude:search" content="Wheels To Feel is an online store (Ghaziabad, India) for aftermarket motorcycle parts: exhausts, seats, air filters, sprockets and fenders for Jawa, Yezdi and BSA bikes. Browse by category, add to cart, sign up for updates. Bold condensed type on a steel-grey and cobalt palette. Similar to a Shopify-style custom bike accessories shop.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dcdedb;--ink:#15171a;--mut:#4d5258;--card:#eceeeb;--line:#b9bdb8;--accent:#1f4bd8;--onaccent:#fff;--dark:#15171a;--ondark:#eceeeb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17191c;--ink:#eceeeb;--mut:#a3a9ad;--card:#202327;--line:#34383d;--accent:#5b82ff;--onaccent:#0b1020;--dark:#0e0f11;--ondark:#eceeeb}}
+:root[data-theme="dark"]{--bg:#17191c;--ink:#eceeeb;--mut:#a3a9ad;--card:#202327;--line:#34383d;--accent:#5b82ff;--onaccent:#0b1020;--dark:#0e0f11;--ondark:#eceeeb}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:900;line-height:.92;margin:0;letter-spacing:.005em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.bar{background:var(--accent);color:var(--onaccent);text-align:center;font-weight:600;padding:8px 12px;font-size:15px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 5vw}
+.logo{font:900 28px/1 "Big Shoulders Display",Impact,sans-serif;text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.cart{background:var(--ink);color:var(--bg);border:0;border-radius:2px;padding:9px 16px;font:600 16px Barlow,sans-serif;cursor:pointer}
+.menu{display:none;background:none;border:2px solid var(--ink);color:var(--ink);width:42px;height:40px;font-size:22px;line-height:1;cursor:pointer;border-radius:2px}
+.hero{padding:7vh 5vw 0;overflow:hidden}
+.hero h1{font-size:clamp(72px,17vw,230px);text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--accent);margin-left:8vw}
+.hero-row{display:flex;gap:28px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin-top:28px}
+.hero p{max-width:30ch;font-size:20px;margin:0}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);padding:15px 30px;font-weight:600;text-decoration:none;border:0;border-radius:2px;font-size:17px;font-family:Barlow,sans-serif;cursor:pointer}
+.btn:hover{filter:brightness(1.12)}
+.pipe{display:block;width:100%;height:auto;margin-top:18px}
+section{padding:72px 5vw}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.head h2{font-size:clamp(44px,7vw,84px)}
+.head a{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:2px solid var(--ink);display:flex;flex-direction:column}
+.thumb{aspect-ratio:4/3;border-bottom:2px solid var(--ink);display:grid;place-items:center;background:var(--bg)}
+.thumb svg{width:70%;height:auto;stroke:var(--ink);fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:30px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.buy{margin-top:auto;padding-top:12px;display:flex;align-items:center;justify-content:space-between}
+.price{font-weight:600;font-size:20px}
+.add{background:var(--ink);color:var(--bg);border:0;padding:9px 14px;font:600 15px Barlow,sans-serif;cursor:pointer;border-radius:2px}
+.add:hover{background:var(--accent);color:var(--onaccent)}
+.fit{background:var(--dark);color:var(--ondark)}
+.fit h2{font-size:clamp(40px,6vw,72px);margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips button{background:transparent;color:inherit;border:2px solid var(--ondark);padding:12px 22px;font:600 17px Barlow,sans-serif;cursor:pointer;border-radius:2px}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.fit p{margin:22px 0 0;max-width:50ch;min-height:3em}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.about h2{font-size:clamp(44px,7vw,92px)}
+.about p{max-width:46ch}
+.quote{border-left:8px solid var(--accent);padding-left:24px}
+.quote q{display:block;font:800 clamp(28px,4vw,44px)/1.05 "Big Shoulders Display",Impact,sans-serif;quotes:"“" "”"}
+.quote cite{display:block;margin-top:14px;font-style:normal;color:var(--mut)}
+.news{background:var(--accent);color:var(--onaccent)}
+.news h2{font-size:clamp(44px,7vw,84px);margin-bottom:20px}
+.news form{display:flex;gap:10px;flex-wrap:wrap}
+.news input{flex:1 1 260px;padding:15px;font:17px Barlow,sans-serif;border:2px solid var(--onaccent);background:transparent;color:var(--onaccent);border-radius:2px}
+.news input::placeholder{color:inherit;opacity:.75}
+.news .btn{background:var(--onaccent);color:var(--accent)}
+.msg{margin:12px 0 0;min-height:1.5em;font-weight:600}
+footer{padding:36px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mut);font-size:15px}
+footer div{display:flex;gap:18px;flex-wrap:wrap}
+dialog{background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:2px;width:min(560px,94vw);max-height:92vh;padding:24px}
+.about .tag{font:800 28px/1 "Big Shoulders Display",Impact,sans-serif;color:var(--accent);margin:14px 0}
+.about h3,.mission h3{font-size:36px;margin-bottom:12px}
+.beliefs{list-style:none;margin:0;padding:0}
+.beliefs li{padding:12px 0;border-bottom:1px solid var(--line);max-width:46ch}
+.mission{padding-top:0}
+.mission p{max-width:60ch}
+.mission .sign{font:900 clamp(30px,5vw,56px)/1 "Big Shoulders Display",Impact,sans-serif;margin-top:24px}
+.contact{background:var(--dark);color:var(--ondark)}
+.contact h2{font-size:clamp(44px,7vw,84px);margin-bottom:16px}
+.contact .btn.alt{background:transparent;color:inherit;border:2px solid var(--ondark)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h2{font-size:44px;margin-bottom:14px}
+#lines{list-style:none;margin:0 0 10px;padding:0}
+#lines li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+#lines button{background:none;border:1px solid var(--ink);color:var(--ink);width:28px;height:28px;cursor:pointer;border-radius:2px}
+.tot{display:flex;justify-content:space-between;font-weight:600;font-size:20px;margin:10px 0 16px}
+dialog label{display:block;font-weight:600;margin:10px 0 4px}
+dialog input[type=text],dialog input[type=tel],dialog textarea{width:100%;padding:11px;font:16px Barlow,sans-serif;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px}
+fieldset{border:2px solid var(--line);margin:14px 0;padding:8px 14px}
+fieldset label{font-weight:500;margin:6px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.row .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+#res a{display:block;margin:10px 0}
+@media (max-width:760px){.about{grid-template-columns:1fr}header{flex-wrap:wrap;gap:10px}.logo{margin-right:auto;font-size:24px}.menu{display:block}nav{display:none;flex-basis:100%;order:5;flex-direction:column;gap:0}nav.open{display:flex}nav a{padding:14px 0;border-top:1px solid var(--line);font-size:18px}section{padding:52px 5vw}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar">Follow us on instagram for updates</div>
+<header>
+  <a class="logo" href="#top">WHEELS TO FEEL</a>
+  <nav id="nav" aria-label="Main"><a href="#shop">Shop</a><a href="#fit">Find your bike</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="cart" id="cart" aria-live="polite">Cart (0)</button>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+</header>
+<main id="top">
+<div class="hero">
+  <h1><span>Make it loud.</span><span>Make it yours.</span></h1>
+  <div class="hero-row">
+    <p>Exhausts, seats, filters and more for Jawa, Yezdi and BSA riders.</p>
+    <a class="btn" href="#shop">Shop all parts</a>
+  </div>
+  <svg class="pipe" viewBox="0 0 1200 90" role="img" aria-label="Exhaust pipe illustration" preserveAspectRatio="xMidYMid meet">
+    <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round">
+      <path d="M0 62 H760 Q790 62 800 50 L840 18 H1200"/>
+      <path d="M0 80 H770 Q808 80 824 64 L850 36 H1200"/>
+      <path d="M1130 18 V36 M1160 18 V36" stroke-width="4"/>
+    </g>
+    <circle cx="1196" cy="27" r="8" fill="var(--accent)"/>
+  </svg>
+</div>
+
+<section id="shop">
+  <div class="head"><h2>Shop by part</h2><a href="#fit">Not sure what fits? Pick your bike</a></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="fit" id="fit">
+  <h2>Pick your bike</h2>
+  <div class="chips" role="group" aria-label="Choose your motorcycle">
+    <button aria-pressed="false" data-m="Jawa 42 Bobber">Jawa 42 Bobber</button>
+    <button aria-pressed="false" data-m="Jawa Perak">Jawa Perak</button>
+    <button aria-pressed="false" data-m="Jawa 42 FJ">Jawa 42 FJ</button>
+    <button aria-pressed="false" data-m="Yezdi Roadster">Yezdi Roadster</button>
+    <button aria-pressed="false" data-m="BSA Gold Star">BSA Gold Star</button>
+  </div>
+  <p id="fitmsg" aria-live="polite">Choose a model to see the parts we make for it.</p>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <h2>About Wheels To Feel</h2>
+    <p class="tag">Where Passion Meets Personalisation.</p>
+    <p>Welcome to Wheels To Feel – a destination for motorcycle enthusiasts who believe their bikes should be more than just a mode of transportation. They should reflect their personality, passion and unique style.</p>
+    <p>At Wheels To Feel, we specialise in bringing your motorcycle customisation dreams to life. From premium accessories and performance upgrades to unique styling modifications, we aim to provide products that make your motorcycle stand out.</p>
+  </div>
+  <div>
+    <h3>What We Believe In</h3>
+    <ul class="beliefs">
+      <li><strong>Quality First:</strong> Carefully selected products for quality and reliability.</li>
+      <li><strong>Unique Designs:</strong> Accessories that give your motorcycle its own identity.</li>
+      <li><strong>Customer Satisfaction:</strong> Your trust and satisfaction are our priority.</li>
+      <li><strong>Passion for Bikes:</strong> Built by motorcycle enthusiasts, for motorcycle enthusiasts.</li>
+    </ul>
+  </div>
+</section>
+<section class="mission">
+  <h3>Our Mission</h3>
+  <p>Our mission is to make motorcycle customisation accessible, exciting and unique for every rider. Whether you want a subtle upgrade or a complete transformation, we’re here to help you create a motorcycle that feels truly yours.</p>
+  <p class="sign">Wheels To Feel – Ride Different. Feel Different.</p>
+</section>
+<section class="contact" id="contact">
+  <h2>Get in touch</h2>
+  <p>📍 Ghaziabad, Uttar Pradesh, India</p>
+  <p>For orders, enquiries and customisation, get in touch with us.</p>
+  <div class="row">
+    <a class="btn" href="https://wa.me/message/723Y4PUREX6GG1" target="_blank" rel="noopener">Message on WhatsApp</a>
+    <a class="btn alt" href="https://www.instagram.com/wheels_too_feel?fqnt=M3l0aW1hbnU3cW84&amp;utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+    <a class="btn alt" href="https://youtube.com/@wheelstofeel?si=NWnPffXkhegYIrAZ" target="_blank" rel="noopener">YouTube</a>
+  </div>
+</section>
+
+<section class="news" id="updates">
+  <h2>Get updates on new parts</h2>
+  <form id="f">
+    <input type="email" id="em" placeholder="Your email address" required aria-label="Email address">
+    <button class="btn" type="submit">Sign up</button>
+  </form>
+  <p class="msg" id="msg" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+  <span>© Wheels To Feel. Ghaziabad, India.</span>
+  <div><a href="https://wa.me/message/723Y4PUREX6GG1" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/wheels_too_feel?fqnt=M3l0aW1hbnU3cW84&amp;utm_source=qr" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@wheelstofeel?si=NWnPffXkhegYIrAZ" target="_blank" rel="noopener">YouTube</a></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <h2 id="dt">Your cart</h2>
+  <p id="empty">Your cart is empty. Add a part from the shop.</p>
+  <ul id="lines"></ul>
+  <div class="tot" id="totrow"><span>Total</span><span id="tot"></span></div>
+  <form id="co">
+    <label for="nm">Full name</label><input type="text" id="nm" required autocomplete="name">
+    <label for="ph">Phone number</label><input type="tel" id="ph" required autocomplete="tel">
+    <label for="ad">Delivery address</label><textarea id="ad" rows="3" required autocomplete="street-address"></textarea>
+    <p class="payinfo"><strong>Payment: UPI only.</strong> After you place the order, you will see a QR code and a UPI button for the exact amount.</p>
+    <div class="row"><button class="btn" type="submit">Place order</button><button class="btn alt" type="button" id="close">Keep shopping</button></div>
+  </form>
+  <div id="res" aria-live="polite"></div>
+</dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+var CFG={store:"Wheels To Feel",upi:"9804020509@ptaxis",whatsapp:"https://wa.me/message/723Y4PUREX6GG1"};
+var items=[
+ {n:"Full-system exhaust",d:"Free-flow stainless steel, deep tone.",p:14500,i:'<path d="M5 60H70Q80 60 85 52L95 38H135"/><path d="M5 72H72Q86 72 92 62L102 50H135"/>'},
+ {n:"Dual seat",d:"Stitched foam seat with grab strap.",p:6800,i:'<path d="M8 52Q20 36 60 40T132 34V48Q90 58 60 60T8 66Z"/>'},
+ {n:"Foldable pillion seat",d:"Folds flat when you ride solo.",p:3200,i:'<path d="M12 64L60 36L128 50"/><path d="M12 64H110"/>'},
+ {n:"Performance air filter",d:"Washable, higher airflow.",p:2400,i:'<ellipse cx="70" cy="50" rx="42" ry="22"/><path d="M28 50V62Q28 78 70 78T112 62V50M50 32V70M70 28V74M90 32V70"/>'},
+ {n:"Sprocket set",d:"Front and rear, gearing options.",p:2900,i:'<circle cx="70" cy="52" r="30"/><circle cx="70" cy="52" r="8"/><path d="M70 14V22M70 82V90M32 52H40M100 52H108M43 25L49 31M91 73L97 79M97 25L91 31M49 73L43 79"/>'},
+ {n:"Short rear fender",d:"Clean tail, includes plate bracket.",p:2100,i:'<path d="M10 66Q50 20 130 56"/><path d="M26 56V72M96 40V64"/>'}
+];
+var g=document.getElementById("grid"),c=document.getElementById("cart");
+items.forEach(function(x,idx){
+ var a=document.createElement("article");a.className="card";
+ a.innerHTML='<div class="thumb"><svg viewBox="0 0 140 100" aria-hidden="true">'+x.i+'</svg></div><div class="body"><h3>'+x.n+'</h3><p>'+x.d+'</p><div class="buy"><span class="price">₹'+x.p.toLocaleString("en-IN")+'</span><button class="add">Add to cart</button></div></div>';
+ a.querySelector(".add").onclick=function(e){addItem(idx);e.target.textContent="Added";setTimeout(function(){e.target.textContent="Add to cart"},1200)};
+ g.appendChild(a);
+});
+var chips=document.querySelectorAll(".chips button"),fm=document.getElementById("fitmsg");
+chips.forEach(function(b){b.onclick=function(){
+ chips.forEach(function(o){o.setAttribute("aria-pressed","false")});
+ b.setAttribute("aria-pressed","true");
+ fm.textContent="For the "+b.dataset.m+": exhausts, dual and foldable seats, air filters, sprockets and short fenders are available. Check the product page for exact fitment.";
+}});
+document.getElementById("f").onsubmit=function(e){e.preventDefault();
+ document.getElementById("msg").textContent="Thanks. We'll email "+document.getElementById("em").value+" when new parts arrive.";
+ e.target.reset();
+};
+var lines=[],dlg=document.getElementById("dlg"),res=document.getElementById("res");
+function inr(n){return "₹"+n.toLocaleString("en-IN")}
+function total(){return lines.reduce(function(s,l){return s+items[l.i].p*l.q},0)}
+function addItem(i){var f=lines.filter(function(l){return l.i===i})[0];if(f)f.q++;else lines.push({i:i,q:1});render()}
+function render(){
+ var n=lines.reduce(function(s,l){return s+l.q},0);
+ c.textContent="Cart ("+n+")";
+ var ul=document.getElementById("lines");ul.innerHTML="";
+ lines.forEach(function(l,k){
+  var li=document.createElement("li"),t=document.createElement("span"),b=document.createElement("button");
+  t.textContent=items[l.i].n+" × "+l.q+"  "+inr(items[l.i].p*l.q);
+  b.textContent="×";b.setAttribute("aria-label","Remove "+items[l.i].n);
+  b.onclick=function(){lines.splice(k,1);render()};
+  li.appendChild(t);li.appendChild(b);ul.appendChild(li);
+ });
+ document.getElementById("tot").textContent=inr(total());
+ document.getElementById("empty").hidden=n>0;
+ document.getElementById("totrow").hidden=n===0;
+ document.getElementById("co").hidden=n===0;
+}
+function link(text,href){var a=document.createElement("a");a.textContent=text;a.href=href;a.target="_blank";a.rel="noopener";return a}
+c.onclick=function(){res.textContent="";render();dlg.showModal()};
+document.getElementById("close").onclick=function(){dlg.close()};
+dialog_close();function dialog_close(){dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()})}
+document.getElementById("co").onsubmit=function(e){
+ e.preventDefault();
+ var m="upi",amt=total();
+ var txt="New order from "+document.getElementById("nm").value+" ("+document.getElementById("ph").value+")\n"+
+  lines.map(function(l){return items[l.i].n+" x "+l.q}).join("\n")+"\nTotal: "+inr(amt)+"\nPayment: "+m.toUpperCase()+"\nAddress: "+document.getElementById("ad").value;
+ res.textContent="";
+ var h=document.createElement("p");h.style.fontWeight="600";res.appendChild(h);
+ var upiUrl="upi://pay?pa="+encodeURIComponent(CFG.upi)+"&pn="+encodeURIComponent(CFG.store)+"&am="+amt+"&cu=INR&tn="+encodeURIComponent("Parts order");
+ h.textContent="Step 1: pay "+inr(amt)+" by scanning the QR code or tapping the button. Step 2: send your order details and a payment screenshot on WhatsApp.";
+ var q=document.createElement("div");q.style.cssText="background:#fff;padding:12px;width:fit-content;margin:10px 0";res.appendChild(q);
+ if(window.QRCode)new QRCode(q,{text:upiUrl,width:200,height:200});
+ var ua=link("Pay "+inr(amt)+" with a UPI app",upiUrl);ua.removeAttribute("target");res.appendChild(ua);
+ var uid=document.createElement("p");uid.textContent="UPI ID: "+CFG.upi;res.appendChild(uid);
+ var ta=document.createElement("textarea");ta.readOnly=true;ta.rows=6;ta.value=txt;ta.setAttribute("aria-label","Order details to copy");ta.style.cssText="width:100%;margin-top:10px;padding:10px;font:15px Barlow,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--ink)";
+ res.appendChild(ta);
+ var cp=document.createElement("button");cp.type="button";cp.className="btn alt";cp.textContent="Copy order details";cp.style.marginTop="10px";cp.onclick=function(){ta.select();try{navigator.clipboard.writeText(txt)}catch(x){document.execCommand("copy")}cp.textContent="Copied"};
+ res.appendChild(cp);
+ res.appendChild(link("Open WhatsApp and paste your order details",CFG.whatsapp));
+};
+var mb=document.getElementById("menu"),nv=document.getElementById("nav");
+function setMenu(o){nv.classList.toggle("open",o);mb.setAttribute("aria-expanded",o);mb.setAttribute("aria-label",o?"Close menu":"Open menu");mb.textContent=o?"✕":"☰"}
+mb.onclick=function(){setMenu(!nv.classList.contains("open"))};
+nv.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){setMenu(false)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+render();
+</script>
+</body>
+</html>
